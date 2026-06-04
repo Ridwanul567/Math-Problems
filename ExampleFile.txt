@@ -1,0 +1,9 @@
+This is an Example File.
+
+1 + 1 = 2
+2 + 2 = 4
+6 + 7 = 13
+9 + 10 = 21
+21 + 5 = 25
+
+Which one is wrong (there is only 1 wrong)?
